@@ -97,16 +97,16 @@ namespace Oxide.Plugins
             [JsonProperty("Sound options")]
             public List<SoundOption> SoundOptions = new List<SoundOption>
             {
+                new SoundOption("Wizard", "assets/prefabs/missions/portal/proceduraldungeon/effects/appear.prefab"),
+                new SoundOption("Dragon Knock", "assets/prefabs/misc/chinesenewyear/dragondoorknocker/effects/door_knock_fx.prefab"),
                 new SoundOption("Goblin Alarm", "assets/prefabs/locks/keypad/effects/lock.code.denied.prefab"),
-                new SoundOption("Item Unlock", "assets/bundled/prefabs/fx/item_unlock.prefab"),
-                new SoundOption("Research Success", "assets/prefabs/deployable/research table/effects/research-success.prefab"),
-                new SoundOption("Keypad Unlock", "assets/prefabs/locks/keypad/effects/lock.code.unlock.prefab"),
-                new SoundOption("Slot Payout", "assets/prefabs/misc/casino/slotmachine/effects/payout.prefab"),
-                new SoundOption("Slot Jackpot", "assets/prefabs/misc/casino/slotmachine/effects/payout_jackpot.prefab"),
-                new SoundOption("Collect Plant", "assets/bundled/prefabs/fx/collect/collect plant.prefab"),
                 new SoundOption("Collect Mushroom", "assets/bundled/prefabs/fx/collect/collect mushroom.prefab"),
-                new SoundOption("Repair Full", "assets/bundled/prefabs/fx/build/repair_full.prefab"),
-                new SoundOption("Promote Metal", "assets/bundled/prefabs/fx/build/promote_metal.prefab")
+                new SoundOption("Item Unlock", "assets/bundled/prefabs/fx/item_unlock.prefab"),
+                new SoundOption("Keypad Unlock", "assets/prefabs/locks/keypad/effects/lock.code.unlock.prefab"),
+                new SoundOption("Payout", "assets/prefabs/misc/casino/slotmachine/effects/payout.prefab"),
+                new SoundOption("Jackpot", "assets/prefabs/misc/casino/slotmachine/effects/payout_jackpot.prefab"),
+                new SoundOption("Head Shake", "assets/rust.ai/agents/fish/shark/effects/bloodcloud.soundonly.prefab"),
+                new SoundOption("Present", "assets/prefabs/misc/xmas/advent_calendar/effects/open_advent.prefab")
             };
 
             [JsonProperty("Debug")]
